@@ -41,5 +41,5 @@ Microservices-based HR and payroll platform with Eureka service discovery, Sprin
 ### Contact
 
 - **LinkedIn:** [linkedin.com/in/kanak-ghawade-66a2412aa](https://www.linkedin.com/in/kanak-ghawade-66a2412aa)
-- **Email:** [ghawadekanak@gmail.com](mailto:ghawadekanak@gmail.com)
+- **Email:** [kanakghawade@gmail.com](mailto:kanakghawade@gmail.com)
 - **GitHub:** [github.com/The-kanak](https://github.com/The-kanak)
