@@ -1,4 +1,4 @@
-# Hi, I'm Kanak Ghawade 👋
+# Hi, I'm Kanak Ghawade
 
 **Java Backend Developer** focused on building secure, multi-tenant, database-driven systems with **Java**, **Spring Boot**, **Spring Security**, **REST APIs**, and **MySQL**.
 
